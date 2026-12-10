@@ -45,5 +45,5 @@ A full-featured E-Commerce backend API built with **Go**, **Gin**, **PostgreSQL*
 
 ## Access URLs
 
-- **Backend API**: `http://localhost:8080`
+-- **Backend API**: `http://localhost:8080`
 - **Frontend Web Application (`/client`)**: `http://localhost:3000`
