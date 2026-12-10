@@ -1,0 +1,95 @@
+# dependencies
+/client/node_modules
+/client/.pnp
+/client/.pnp.js
+/client/.yarn/install-state.gz
+
+# testing
+/client/coverage
+
+# next.js
+/client/.next/
+/client/out/
+
+# production
+/client/build
+
+# vercel
+/client/.vercel
+
+# typescript
+/client/*.tsbuildinfo
+/client/next-env.d.ts
+
+# =====================
+# SERVER (Go)
+# =====================
+
+# compiled binaries
+/server/*.exe
+/server/*.exe~
+/server/*.dll
+/server/*.so
+/server/*.dylib
+/server/*.test
+/server/*.out
+
+# build output
+/server/bin/
+/server/dist/
+/server/main
+
+# go workspace
+/server/go.work
+/server/go.work.sum
+
+# vendored deps (uncomment if you don't commit vendor/)
+# /server/vendor/
+
+# =====================
+# ENV FILES
+# =====================
+
+# app.env and any env secrets
+/server/app.env
+*.env
+*.env.*
+!.env.example
+
+# keep example templates
+!.env.example
+!*.env.example
+
+# =====================
+# MISC (whole repo)
+# =====================
+
+.DS_Store
+Thumbs.db
+*.pem
+*.key
+*.log
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# local env files
+.env*.local
+
+# =====================
+# DOCKER / OS
+# =====================
+
+*.pid
+*.seed
+*.pid.lock
